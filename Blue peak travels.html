@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Peak Travels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Poppins', sans-serif; background:#f5f6fa; }
+
+    header { text-align:center; padding:20px; background:white; }
+    header img { max-width:220px; display:block; margin:auto; }
+    header h1 { margin-top:10px; color:#0a3d62; }
+
+    nav { display:flex; justify-content:center; gap:20px; background:#1e3799; padding:10px; }
+    nav a { color:white; text-decoration:none; font-weight:500; }
+
+    .hero {
+      height:90vh;
+      background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200') center/cover;
+      display:flex; flex-direction:column; justify-content:center; align-items:center;
+      color:white; text-align:center;
+    }
+
+    .btn { margin-top:10px; padding:10px 20px; background:#38ada9; color:white; border:none; border-radius:5px; cursor:pointer; }
+
+    section { padding:50px 20px; text-align:center; }
+
+    .packages { display:grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+
+    .card {
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      text-align:left;
+    }
+
+    .card img { width:100%; height:180px; object-fit:cover; }
+
+    .card-content { padding:15px; }
+
+    footer { background:#0a3d62; color:white; padding:15px; text-align:center; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="Logo.png">
+  <h1>BLUE PEAK TRAVELS</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#packages">Packages</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Explore Beautiful Destinations</h2>
+  <p>Your Dream Journey Starts Here ✈️</p>
+  <a href="https://wa.me/919311738434" target="_blank">
+    <button class="btn">Book Now</button>
+  </a>
+</section>
+
+<section id="packages">
+  <h2>Our Tour Packages</h2>
+  <div class="packages">
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?manali,mountains">
+      <div class="card-content">
+        <h3>Manali Group Trip</h3>
+        <p>5 Nights / 6 Days | Solang Valley, Rohtang Pass, Mall Road.</p>
+        <p><b>₹4999</b></p>
+        <a href="https://wa.me/919311738434"><button class="btn">Book Now</button></a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?kedarnath,temple">
+      <div class="card-content">
+        <h3>Kedarnath Trip</h3>
+        <p>Spiritual journey with Himalayan views.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?ladakh,mountains">
+      <div class="card-content">
+        <h3>Leh Ladakh</h3>
+        <p>Pangong Lake, Nubra Valley & adventure.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?goa,beach">
+      <div class="card-content">
+        <h3>Goa</h3>
+        <p>Beaches, nightlife & fun vibes.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?lakshadweep,island">
+      <div class="card-content">
+        <h3>Lakshadweep</h3>
+        <p>Clear water & island beauty.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?meghalaya,waterfall">
+      <div class="card-content">
+        <h3>Meghalaya</h3>
+        <p>Waterfalls & nature vibes.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?kerala,backwaters">
+      <div class="card-content">
+        <h3>Kerala</h3>
+        <p>Backwaters & peaceful nature.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?kashmir,dal-lake">
+      <div class="card-content">
+        <h3>Kashmir</h3>
+        <p>Dal Lake & snow mountains.</p>
+        <input type="text" placeholder="Enter Days/Nights">
+        <button class="btn">Customize</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>WhatsApp: +91 93117 38434</p>
+</section>
+
+<footer>
+  <p>© 2026 Blue Peak Travels</p>
+</footer>
+
+</body>
+</html>
